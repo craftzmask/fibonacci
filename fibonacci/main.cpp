@@ -68,16 +68,6 @@ namespace chili
 		return num;
 	}
 
-	int fib(int num)
-	{
-		if (num == 0 || num == 1)
-		{
-			return num;
-		}
-
-		return fib(num - 1) + fib(num - 2);
-	}
-
 	void strrev(char* pl)
 	{
 		char* pr = pl;
@@ -114,16 +104,6 @@ namespace chili
 			*dest = *src;
 		}
 		*dest = 0;
-	}
-
-	int strlen(char* s)
-	{
-		int count = 0;
-		for (; *s != 0; s++)
-		{
-			count++;
-		}
-		return count;
 	}
 }
 
@@ -191,6 +171,7 @@ public:
 	void Save(const char* filename) const
 	{
 		std::ofstream out(filename, std::ios::binary);
+		
 		out.write(reinterpret_cast<const char*>(&currentNumberEntries), sizeof(currentNumberEntries));
 		for (int i = 0; i < currentNumberEntries; i++)
 		{
