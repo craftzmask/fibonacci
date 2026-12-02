@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="fibonacci/fibonacci.vcxproj" />
+  <Project Path="fibonacci/fibonacci.vcxproj" Id="dce5d16a-7712-48e0-90a6-96b39c8abe0b" />
 </Solution>
